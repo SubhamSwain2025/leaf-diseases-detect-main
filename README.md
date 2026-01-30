@@ -1,5 +1,8 @@
 # 🌿 Leaf Disease Detection System
 
+🚀 **Live Demo:**
+👉 **[https://leaf-diseases-detection.streamlit.app/](https://leaf-diseases-detection.streamlit.app/)**
+
 An AI-powered **Leaf Disease Detection System** built using **Python, FastAPI, and Streamlit**.
 This project detects plant leaf diseases from images, analyzes severity, and provides treatment recommendations using vision-based AI models.
 
@@ -127,7 +130,7 @@ DEFAULT_MAX_TOKENS=1024
 streamlit run main.py
 ```
 
-App will open at:
+App runs at:
 
 ```
 http://localhost:8501
@@ -145,16 +148,8 @@ uvicorn app:app --reload
 
 ## 🧪 Testing
 
-* API testing:
-
 ```bash
 python test_api.py
-```
-
-* Image utilities test:
-
-```bash
-python utils.py
 ```
 
 ---
@@ -170,26 +165,19 @@ python utils.py
 ## 🧩 Use Cases
 
 * 🌾 Agriculture & farming
-* 🎓 Student & academic projects
-* 🤖 AI / ML demonstrations
-* 📄 Resume & portfolio projects
-* 🔬 Research & experimentation
+* 🎓 Student projects
+* 🤖 AI / ML demos
+* 📄 Portfolio & resume projects
+* 🔬 Research
 
 ---
 
 ## 📜 License
 
-This project is released under the **MIT License**.
+Released under the **MIT License**.
 
 ---
 
-## ⭐ Support & Contribution
+## ⭐ Support
 
-If you find this project useful:
-
-* ⭐ Star the repository
-* 📌 Use it in your portfolio
-* 🔧 Fork & improve it further
-
-
-Just tell me 👍
+Just say the word 😄
