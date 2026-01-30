@@ -1,28 +1,38 @@
 # 🌿 Leaf Disease Detection System
 
 An AI-powered **Leaf Disease Detection System** built using **Python, FastAPI, and Streamlit**.
-This project detects plant leaf diseases from images, analyzes severity, and provides treatment recommendations using advanced vision-based AI models.
+This project detects plant leaf diseases from images, analyzes severity, and provides treatment recommendations using vision-based AI models.
+
+---
+
+## 📂 Media Samples
+
+| File Name              | Description                      |
+| ---------------------- | -------------------------------- |
+| `brown-spot-4 (1).jpg` | Sample diseased leaf image       |
+| `video.gif`            | Demo of the application workflow |
 
 ---
 
 ## 📌 Project Overview
 
-This system helps farmers, students, and researchers identify plant diseases quickly using leaf images.
-It works through:
+This system helps **farmers, students, and researchers** quickly identify plant diseases using leaf images.
 
-* A **FastAPI backend** for disease detection
-* A **Streamlit web interface** for easy image upload and result visualization
+It consists of:
+
+* 🧠 **FastAPI backend** for disease detection & analysis
+* 🎨 **Streamlit frontend** for image upload and result visualization
 
 ---
 
 ## ✨ Key Features
 
 * 🌱 Detects **multiple plant leaf diseases**
-* 📊 Predicts **disease severity** (mild, moderate, severe)
+* 📊 Predicts **disease severity** (mild / moderate / severe)
 * 🎯 Provides **confidence score**
 * 💊 Suggests **treatment recommendations**
-* ⚡ Fast image analysis
-* 🖼️ Supports common image formats (JPG, PNG, etc.)
+* ⚡ Fast image processing
+* 🖼️ Supports **JPG, JPEG, PNG** formats
 
 ---
 
@@ -31,14 +41,15 @@ It works through:
 ```
 leaf-diseases-detect/
 │
-├── main.py              # Streamlit frontend
 ├── app.py               # FastAPI backend
+├── main.py              # Streamlit frontend
 ├── utils.py             # Image processing helpers
-├── requirements.txt     # Python dependencies
 ├── test_api.py          # API testing
+├── requirements.txt     # Python dependencies
 ├── Leaf Disease/        # Core AI detection logic
-├── Media/               # Sample leaf images
-└── README.md
+├── Media/               # Sample images & demo GIF
+├── README.md
+└── LICENSE
 ```
 
 ---
@@ -46,22 +57,22 @@ leaf-diseases-detect/
 ## 🧠 How It Works
 
 1. User uploads a **leaf image**
-2. Image is processed and analyzed
+2. Image is preprocessed
 3. AI model detects:
 
    * Disease name
    * Disease type
    * Severity level
    * Confidence score
-4. System returns **clear and structured results**
+4. System returns **structured results with recommendations**
 
 ---
 
 ## ⚙️ Requirements
 
-* Python **3.8 or higher**
-* Virtual environment (recommended)
-* API key configured using environment variables
+* Python **3.8+**
+* Virtual environment (**recommended**)
+* API key via environment variables
 
 ---
 
@@ -78,7 +89,7 @@ Activate it:
 **Windows**
 
 ```bash
-.\venv\Scripts\activate
+venv\Scripts\activate
 ```
 
 **Linux / macOS**
@@ -99,7 +110,7 @@ python -m pip install -r requirements.txt
 
 ### 3️⃣ Environment Setup
 
-Create a `.env` file in the root folder:
+Create a `.env` file in the root directory:
 
 ```env
 GROQ_API_KEY=your_api_key_here
@@ -116,6 +127,12 @@ DEFAULT_MAX_TOKENS=1024
 streamlit run main.py
 ```
 
+App will open at:
+
+```
+http://localhost:8501
+```
+
 ---
 
 ### 5️⃣ Run FastAPI Backend (Optional)
@@ -128,13 +145,13 @@ uvicorn app:app --reload
 
 ## 🧪 Testing
 
-* Run API tests:
+* API testing:
 
 ```bash
 python test_api.py
 ```
 
-* Test image processing:
+* Image utilities test:
 
 ```bash
 python utils.py
@@ -146,17 +163,17 @@ python utils.py
 
 * ⏱️ Average response time: **2–4 seconds**
 * 🎯 Accuracy: **High for common leaf diseases**
-* 🖼️ Image size supported: up to **10MB**
+* 🖼️ Max image size: **10MB**
 
 ---
 
 ## 🧩 Use Cases
 
-* Agriculture & farming
-* Student projects
-* AI / ML demonstrations
-* Research & learning
-* Resume / portfolio project
+* 🌾 Agriculture & farming
+* 🎓 Student & academic projects
+* 🤖 AI / ML demonstrations
+* 📄 Resume & portfolio projects
+* 🔬 Research & experimentation
 
 ---
 
@@ -166,10 +183,13 @@ This project is released under the **MIT License**.
 
 ---
 
-## ⭐ Support
+## ⭐ Support & Contribution
 
-If you like this project:
+If you find this project useful:
 
 * ⭐ Star the repository
 * 📌 Use it in your portfolio
-* 📈 Improve and extend it further
+* 🔧 Fork & improve it further
+
+
+Just tell me 👍
